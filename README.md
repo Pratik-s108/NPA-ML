@@ -32,7 +32,7 @@ pip install -r requirements.txt
 ```
 
 ### 2. Download Dataset
-Download `data/cd-traning.csv` from the [Give Me Some Credit Kaggle competition](https://www.kaggle.com/c/GiveMeSomeCredit/data) and place it in the project directory.
+Download `data/cs-training.csv` from the [Give Me Some Credit Kaggle competition](https://www.kaggle.com/c/GiveMeSomeCredit/data) and place it in the project directory.
 
 ### 3. Train the Model
 ```bash
@@ -55,7 +55,7 @@ ML project/
 ├── npa_prediction.py         # Training script
 ├── app.py                    # Streamlit web application
 ├── model.pkl                 # Saved trained model (generated)
-├── data/cd-traning.csv           # Dataset (downloaded)
+├── data/cs-training.csv           # Dataset (downloaded)
 ├── class_balance.png         # Class distribution chart (generated)
 ├── confusion_matrix.png      # Model performance (generated)
 ├── feature_importance.png    # Top features chart (generated)

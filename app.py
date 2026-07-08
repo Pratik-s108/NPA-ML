@@ -90,7 +90,7 @@ fig, ax = plt.subplots(figsize=(6, 4))
 importances.plot(kind="barh", ax=ax, color="#4c72b0")
 ax.set_xlabel("Importance")
 ax.set_title("Feature Importances (Random Forest)")
-plt.tight_left()
+plt.tight_layout()
 st.sidebar.pyplot(fig)
 st.sidebar.caption("Higher bars = more influence on prediction")
 

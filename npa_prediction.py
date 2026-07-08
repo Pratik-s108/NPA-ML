@@ -21,7 +21,7 @@ from sklearn.metrics import (
 import joblib  # <-- new import for saving the model
 
 # ---------- CONFIG ----------
-DATA_PATH = "data/cd-traning.csv"     # your dataset file in data folder
+DATA_PATH = "data/cs-training.csv"     # your dataset file in data folder
 TARGET_COLUMN = "SeriousDlqin2yrs"  # this is the "NPA yes/no" column
 
 # ---------- STEP 1: LOAD DATA ----------
