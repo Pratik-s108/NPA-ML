@@ -30,6 +30,10 @@ This project uses the **"Give Me Some Credit"** dataset from Kaggle to predict l
 ```bash
 pip install -r requirements.txt
 ```
+### OR
+```bash
+python -m pip install -r requirements.txt
+```
 
 ### 2. Download Dataset
 Download `data/cd-traning.csv` from the [Give Me Some Credit Kaggle competition](https://www.kaggle.com/c/GiveMeSomeCredit/data) and place it in the project directory.
