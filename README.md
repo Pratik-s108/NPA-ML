@@ -367,7 +367,7 @@ Feature importance measures how much each input variable contributes to model pr
 
 ---
 
-## ❓ Frequently Asked Interview Questions
+## ❓ Frequently Asked Questions
 
 ### What is NPA?
 
@@ -511,5 +511,4 @@ This model is for learning/demo purposes only. It should NOT be used for actual 
 
 ---
 
-*Made with ❤️ for ML learning and internship projects*
 *Featuring professional UI design and comprehensive documentation for project presentation*
