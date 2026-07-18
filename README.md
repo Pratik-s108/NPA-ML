@@ -202,6 +202,66 @@ Display styled result card to user
 
 ---
 
+## 🚀 How to Run the Web App
+
+Follow these steps to run the NPA Prediction Dashboard locally:
+
+### 1. Install Dependencies
+
+Ensure Python 3.8+ is installed. Install all required packages:
+
+```bash
+pip install -r requirements.txt
+```
+
+*Includes:*
+- `streamlit`
+- `scikit-learn`
+- `pandas`
+- `numpy`
+- visualisation libraries
+
+### 2. Launch the App
+## 1. Install Streamlit (if not already installed):
+pip install streamlit
+2. Verify Installation:
+streamlit --version
+2. This should show your installed version (e.g., streamlit 1.24.0).
+3. Ensure Virtual Environment is Activated (if using one):
+  - On Windows: venv\Scripts\activate
+  - On macOS/Linux: source venv/bin/activate
+4. Add Streamlit to PATH (if needed):
+  - Locate the streamlit executable (e.g., C:\Users\ASUS\AppData\Local\Programs\Python\Python39\Scripts\streamlit.exe).
+  - Add this path to your system’s Environment Variables > Path.
+
+##  🧪 Test the Fix
+
+Run:
+streamlit run app.py
+This should launch your app in a browser at http://localhost:8501.
+```bash
+streamlit run app.py
+```
+
+This will launch the dashboard in your default browser at `http://localhost:8501`.
+
+### 3. Dataset Requirement
+
+- Place the `cs-training.csv` file in the `data/` folder.
+- Download from [Kaggle's "Give Me Some Credit" competition](https://www.kaggle.com/c/GiveMeSomeCredit/data).
+
+---
+
+### 🧪 Example Output Interpretation
+
+| Risk Level | Probability Range | Recommendation |
+|------------|-------------------|----------------|
+| 🟢 **Low Risk** | < 30% | Loan can be considered after standard verification |
+| 🟡 **Medium Risk** | 30–70% | Requires manual review by senior credit analyst |
+| 🔴 **High Risk** | > 70% | Additional verification, collateral, or guarantor may be required |
+
+---
+
 ## 📚 Python Libraries
 
 | Library | Purpose |
