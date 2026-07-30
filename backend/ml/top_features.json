@@ -1,0 +1,50 @@
+[
+  {
+    "feature": "RevolvingUtilizationOfUnsecuredLines",
+    "importance": 0.3419987552623777
+  },
+  {
+    "feature": "total_past_due_count",
+    "importance": 0.21559712630663727
+  },
+  {
+    "feature": "NumberOfDependents",
+    "importance": 0.17784287268553353
+  },
+  {
+    "feature": "NumberOfTimes90DaysLate",
+    "importance": 0.0711559194551576
+  },
+  {
+    "feature": "NumberOfTime30-59DaysPastDueNotWorse",
+    "importance": 0.05713832815135572
+  },
+  {
+    "feature": "age",
+    "importance": 0.03960931668069578
+  },
+  {
+    "feature": "DebtRatio",
+    "importance": 0.019909410601513234
+  },
+  {
+    "feature": "income_to_debt_ratio",
+    "importance": 0.016419026928760194
+  },
+  {
+    "feature": "MonthlyIncome",
+    "importance": 0.01597635718207779
+  },
+  {
+    "feature": "NumberRealEstateLoansOrLines",
+    "importance": 0.015967401252767646
+  },
+  {
+    "feature": "NumberOfOpenCreditLinesAndLoans",
+    "importance": 0.014985452466158615
+  },
+  {
+    "feature": "NumberOfTime60-89DaysPastDueNotWorse",
+    "importance": 0.013400033026964927
+  }
+]
