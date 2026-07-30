@@ -1,6 +1,11 @@
 # NPA (Non-Performing Asset) Loan Default Prediction
 
-> Professional banking dashboard for predicting loan default risk using machine learning. Built with Python, scikit-learn, and Streamlit for educational and internship project purposes.
+> Professional banking dashboard for predicting loan default risk using machine learning. Built with Python (FastAPI), React (TypeScript), and SQLAlchemy with SQLite for educational and internship project purposes.
+
+## Technical Stack
+- **Backend**: FastAPI (Python 3.11) with SQLAlchemy ORM
+- **Database**: SQLite (`npa_prediction.db`)
+- **Frontend**: React (TypeScript) with Vite
 
 ## 📊 Project Overview
 
