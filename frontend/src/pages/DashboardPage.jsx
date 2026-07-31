@@ -1,6 +1,5 @@
 import React, { useEffect, useState } from 'react';
 import { predictionAPI } from '../services/api';
-import { useAuth } from '../contexts/AuthContext';
 import Button from '../components/Button';
 import Chart from '../components/Chart';
 import RiskModal from '../components/RiskModal';
@@ -113,7 +112,6 @@ const DashboardPage = () => {
   const [loading, setLoading] = useState(false);
   const [modalOpen, setModalOpen] = useState(false);
   const [modalData, setModalData] = useState(null);
-  const { logout } = useAuth();
 
   useEffect(() => {
     Promise.all([predictionAPI.getModelMetrics(), predictionAPI.getFeatureImportance()])
@@ -169,14 +167,13 @@ const DashboardPage = () => {
 
   return (
     <div className="dashboard-container">
-      <header className="dashboard-header">
+      <section className="dashboard-header">
         <div>
           <p className="eyebrow">Decision workspace</p>
           <h1 className="dashboard-title">Credit risk assessment</h1>
           <p className="dashboard-subtitle">Estimate the likelihood of default from a borrower profile.</p>
         </div>
-        <Button variant="secondary" onClick={() => { logout(); window.location.href = '/login'; }}>Logout</Button>
-      </header>
+      </section>
 
       <section className="workspace-grid">
         <form onSubmit={handleSubmit} className="prediction-card assessment-panel">

@@ -4,6 +4,9 @@ import LandingPage from './pages/LandingPage';
 import LoginPage from './pages/LoginPage';
 import SignupPage from './pages/SignupPage';
 import DashboardPage from './pages/DashboardPage';
+import AboutPage from './pages/AboutPage';
+import Header from './components/Header';
+import Footer from './components/Footer';
 
 // Fix styling import reference
 import './App.css';
@@ -15,6 +18,10 @@ function ProtectedRoute({ children }) {
   return isAuthenticated ? children : <Navigate to="/login" replace />;
 }
 
+function ProtectedLayout({ children }) {
+  return <ProtectedRoute><div className="app-shell"><Header /><main className="app-content">{children}</main><Footer /></div></ProtectedRoute>;
+}
+
 function App() {
   return (
     <AuthProvider>
@@ -24,7 +31,8 @@ function App() {
           <Route path="/auth" element={<Navigate to="/login" replace />} />
           <Route path="/login" element={<LoginPage />} />
           <Route path="/signup" element={<SignupPage />} />
-          <Route path="/predict" element={<ProtectedRoute><DashboardPage /></ProtectedRoute>} />
+          <Route path="/predict" element={<ProtectedLayout><DashboardPage /></ProtectedLayout>} />
+          <Route path="/about" element={<ProtectedLayout><AboutPage /></ProtectedLayout>} />
           <Route path="*" element={<Navigate to="/" replace />} />
         </Routes>
       </BrowserRouter>
