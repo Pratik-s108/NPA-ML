@@ -142,7 +142,7 @@ export const predictionAPI = {
 // Health check
 export const healthAPI = {
   check: async () => {
-    return apiRequest('/health');
+    return apiRequest('/api/health');
   },
 };
 
